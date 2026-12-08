@@ -6,6 +6,9 @@ export default defineConfig({
   server: {
     port: 5173,
     host: true
+  },
+  preview: {
+    host: true,
+    allowedHosts: ['the-cakes.onrender.com', '.onrender.com']
   }
 });
-
